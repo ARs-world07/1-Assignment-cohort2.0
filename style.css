@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    text-align: center;
+}
+#header{
+    background-color: #123456;
+    color: white;
+    padding: 3rem 2rem;
+    font-size: 20px;
+    
+}
+h1,h4{
+    text-transform: uppercase;
+}
+
+#about{
+    margin: 2rem 8rem;
+    background-color: rgb(238, 245, 245);
+    padding: 4rem 1rem;
+    border-radius: 7px;
+
+}
+#edu{
+    margin: 2rem 8rem;
+    background-color:rgba(202, 234, 246, 0.673);
+    padding: 4rem;
+}
+#skill{
+    margin: 2rem 8rem;
+    background-color: rgba(224, 221, 33, 0.295);
+    padding: 4rem;
+    font-weight: 900;
+}
+#project{
+    margin: 2rem 8rem;
+    background-color: rgba(211, 68, 7, 0.148);
+    padding: 4rem;
+
+}
+#contact{
+    margin: 2rem 8rem;
+    background-color: rgba(48, 223, 24, 0.193);
+    padding: 4rem;
+
+}
+footer{
+    background-color:#123456;
+    padding: 2rem;
+    color: white;
+}
+.content p{
+    background-color: white;
+    font-size: 22px;
+    border-radius: 5px;
+    padding: 1rem;
+    margin:2px;
+    width: 60%;
+    position: relative;
+    left: 20%;
+    
+}
+.content{
+    border-radius: 7px;
+}
